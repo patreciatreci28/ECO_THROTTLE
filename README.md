@@ -1,0 +1,1 @@
+<img width="1366" height="720" alt="cia - Wokwi ESP32, STM32, Arduino Simulator - Google Chrome 12_18_2026 4_53_24 PM" src="https://github.com/user-attachments/assets/b6cfc65e-4b46-415c-926b-3831f965655a" />
